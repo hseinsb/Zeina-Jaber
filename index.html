@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Your Home Fast | Zeina Jaber Real Estate</title>
+    <meta name="description" content="Get top dollar for your home. Free valuation in 24 hours. 5 years serving Wayne, Washtenaw & Oakland counties.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        magenta: {
+                            DEFAULT: '#E91E8C',
+                            50: '#FDF2F7',
+                            100: '#FCE7F3',
+                            500: '#E91E8C',
+                            600: '#C71671',
+                            700: '#A11359'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+        
+        /* Floating animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        /* Pulse animation */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.9); opacity: 1; }
+            100% { transform: scale(1.3); opacity: 0; }
+        }
+        
+        .pulse-ring {
+            animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        /* Gradient animation */
+        @keyframes gradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        
+        .gradient-animate {
+            background-size: 200% 200%;
+            animation: gradient 8s ease infinite;
+        }
+        
+        /* Number count animation */
+        .count-up {
+            font-variant-numeric: tabular-nums;
+        }
+        
+        /* Hover scale */
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Image overlay */
+        .img-overlay {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .img-overlay::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .img-overlay:hover::after {
+            opacity: 1;
+        }
+        
+        /* Sticky CTA */
+        .sticky-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+            transform: scale(0);
+            transition: transform 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        
+        .sticky-cta.show {
+            transform: scale(1);
+        }
+        
+        /* Mobile bar */
+        @media (max-width: 768px) {
+            .mobile-bar {
+                display: flex;
+            }
+            .sticky-cta {
+                display: none;
+            }
+        }
+        
+        @media (min-width: 769px) {
+            .mobile-bar {
+                display: none;
+            }
+        }
+        
+        /* Glowing effect */
+        .glow {
+            box-shadow: 0 0 40px rgba(233, 30, 140, 0.4);
+        }
+        
+        .glow:hover {
+            box-shadow: 0 0 60px rgba(233, 30, 140, 0.6);
+        }
+        
+        /* Modern select dropdowns */
+        select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23E91E8C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            background-size: 1.5rem;
+            padding-right: 3rem;
+        }
+        
+        select:hover {
+            border-color: #E91E8C;
+        }
+        
+        select:focus {
+            outline: none;
+            border-color: #E91E8C;
+            box-shadow: 0 0 0 3px rgba(233, 30, 140, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+    
+    <!-- Minimal Nav -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div>
+                    <span class="text-2xl font-black tracking-tight">ZEINA JABER</span>
+                </div>
+                <div class="flex items-center gap-6">
+                    <a href="tel:7344044654" class="hidden md:flex items-center gap-2 text-lg font-bold text-magenta hover:text-magenta-600 transition">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                        </svg>
+                        734-404-4654
+                    </a>
+                    <a href="#valuation" class="bg-magenta text-white px-6 py-3 rounded-full font-bold hover:bg-magenta-600 transition shadow-lg hover:shadow-xl">
+                        Free Valuation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO - Bold & Visual -->
+    <section class="relative pt-32 pb-0 md:pt-40 overflow-x-clip bg-gradient-to-br from-gray-50 via-white to-magenta-50">
+        <!-- Floating shapes -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-magenta-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 float"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-pink-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 float" style="animation-delay: 2s;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left: Copy -->
+                <div>
+                    <div class="inline-block bg-magenta-100 text-magenta-700 px-4 py-2 rounded-full text-sm font-bold mb-6">
+                        ⚡ FREE 24-HOUR VALUATION
+                    </div>
+                    <h1 class="text-5xl md:text-7xl lg:text-8xl font-black leading-none mb-6 tracking-tight">
+                        Sell Your<br>
+                        <span class="text-magenta">Home Fast.</span><br>
+                        Get Top Dollar.
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed">
+                        Professional marketing. Expert negotiation.<br class="hidden md:block">
+                        <span class="font-bold text-gray-900">Zero stress.</span>
+                    </p>
+                    
+                    <!-- Big CTA -->
+                    <div class="flex flex-col sm:flex-row gap-4 mb-4">
+                        <a href="#valuation" class="group relative inline-flex items-center justify-center gap-3 bg-magenta text-white px-10 py-6 rounded-2xl text-lg font-black hover:bg-magenta-600 transition shadow-2xl glow">
+                            <span>SELLING? GET VALUATION</span>
+                            <svg class="w-5 h-5 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                        <a href="#buyer-alerts" class="inline-flex items-center justify-center gap-3 bg-white border-3 border-gray-900 text-gray-900 px-10 py-6 rounded-2xl text-lg font-black hover:bg-gray-900 hover:text-white transition shadow-xl">
+                            <span>BUYING? GET ALERTS</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-8 italic">Or call/text: <a href="tel:7344044654" class="font-bold text-magenta hover:underline">734-404-4654</a></p>
+                    
+                    <!-- Trust badges -->
+                    <div class="flex flex-wrap items-center gap-6 text-sm">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="font-bold">5 Years Experience</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-magenta" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="font-bold">Licensed #443687</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="font-bold">Equal Housing</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right: Image -->
+                <div class="relative overflow-visible">
+                    <div class="relative z-10">
+                        <img src="images/zeina-headshot.jpg" 
+                             alt="Zeina Jaber - Real Estate Agent serving Wayne, Washtenaw, and Oakland Counties"
+                             class="w-full md:w-[600px] lg:w-[700px] ml-auto"
+                             style="transform: translateX(10%);">
+                    <!-- Floating stat cards -->
+                    <div class="hidden lg:block absolute -left-8 top-20 bg-white rounded-2xl shadow-2xl p-6 w-48 float" style="animation-delay: 1s;">
+                        <div class="text-4xl font-black text-magenta mb-1">$300K</div>
+                        <div class="text-sm font-bold text-gray-600">Avg Sale Price</div>
+                    </div>
+                    <div class="hidden lg:block absolute -right-8 bottom-32 bg-white rounded-2xl shadow-2xl p-6 w-48 float">
+                        <div class="text-4xl font-black text-magenta mb-1">20 Days</div>
+                        <div class="text-sm font-bold text-gray-600">Avg Time to Sell</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS - Big Numbers -->
+    <section class="py-16 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-5xl md:text-6xl font-black text-magenta mb-2">$2.4M</div>
+                    <div class="text-sm md:text-base font-bold text-gray-400">TOTAL VALUE SOLD</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl md:text-6xl font-black text-magenta mb-2 count-up" data-count="100" data-suffix="%">0%</div>
+                    <div class="text-sm md:text-base font-bold text-gray-400">CLIENT SATISFACTION</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl md:text-6xl font-black text-magenta mb-2 count-up" data-count="20">0</div>
+                    <div class="text-sm md:text-base font-bold text-gray-400">AVG DAYS TO SELL</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl md:text-6xl font-black text-magenta mb-2">$300K</div>
+                    <div class="text-sm md:text-base font-bold text-gray-400">AVG SALE PRICE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anchor for buyer alerts (redirects to unified form) -->
+    <div id="buyer-alerts"></div>
+
+    <!-- SUCCESS STORIES CAROUSEL -->
+    <section class="py-20 bg-gradient-to-br from-gray-50 to-magenta-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-6xl font-black mb-4">Real Homes. <span class="text-magenta">Real Reviews.</span></h2>
+                <p class="text-xl text-gray-600">6 recent sales • Swipe to see more</p>
+            </div>
+            
+            <!-- Carousel Container -->
+            <div class="relative">
+                <!-- Carousel Track -->
+                <div class="overflow-hidden" id="carousel">
+                    <div class="flex transition-transform duration-700 ease-in-out" id="carousel-track">
+                        
+                        <!-- Slide 1: Canton $665K -->
+                        <div class="w-full flex-shrink-0 px-2">
+                            <div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden">
+                                <div class="aspect-[16/9] bg-gray-200 relative">
+                                    <img src="images/665k.png" alt="1549 McLaine St, Canton" class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                    <div class="absolute top-4 left-4 right-4 flex justify-between items-start">
+                                        <div class="bg-magenta text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            SOLD MAY 2025
+                                        </div>
+                                        <div class="bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            SELLER
+                                        </div>
+                                    </div>
+                                    <div class="absolute bottom-4 left-4 right-4">
+                                        <h3 class="text-white font-black text-3xl mb-2">$665,000</h3>
+                                        <p class="text-white/90 text-lg mb-1">1549 McLaine St</p>
+                                        <p class="text-white/80">Canton, MI 48188</p>
+                                    </div>
+                                </div>
+                                <div class="p-8">
+                                    <div class="flex items-center gap-1 mb-4">
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    </div>
+                                    <p class="text-xl text-gray-700 italic leading-relaxed">"Zeina sold our Canton home for top dollar! Her marketing was incredible and she guided us through everything. Couldn't have asked for better."</p>
+                                    <div class="flex items-center gap-3 mt-6 pt-6 border-t border-gray-100">
+                                        <div class="w-12 h-12 bg-magenta-200 rounded-full flex items-center justify-center font-bold text-magenta">MR</div>
+                                        <div>
+                                            <div class="font-bold text-gray-900">M.R.</div>
+                                            <div class="text-sm text-gray-500">Seller, Canton</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2: Livonia $395K -->
+                        <div class="w-full flex-shrink-0 px-2">
+                            <div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden">
+                                <div class="aspect-[16/9] bg-gray-200 relative">
+                                    <img src="images/395k.jpg" alt="31301 Wentworth St, Livonia" class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                    <div class="absolute top-4 left-4 right-4 flex justify-between items-start">
+                                        <div class="bg-magenta text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            SOLD SEP 2023
+                                        </div>
+                                        <div class="bg-green-600 text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            BUYER
+                                        </div>
+                                    </div>
+                                    <div class="absolute bottom-4 left-4 right-4">
+                                        <h3 class="text-white font-black text-3xl mb-2">$395,000</h3>
+                                        <p class="text-white/90 text-lg mb-1">31301 Wentworth St</p>
+                                        <p class="text-white/80">Livonia, MI 48154</p>
+                                    </div>
+                                </div>
+                                <div class="p-8">
+                                    <div class="flex items-center gap-1 mb-4">
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    </div>
+                                    <p class="text-xl text-gray-700 italic leading-relaxed">"As first-time buyers, Zeina made everything so easy. She found us our dream home in Livonia and negotiated a great deal!"</p>
+                                    <div class="flex items-center gap-3 mt-6 pt-6 border-t border-gray-100">
+                                        <div class="w-12 h-12 bg-magenta-200 rounded-full flex items-center justify-center font-bold text-magenta">TK</div>
+                                        <div>
+                                            <div class="font-bold text-gray-900">T.K.</div>
+                                            <div class="text-sm text-gray-500">Buyer, Livonia</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3: Dearborn Heights $355K -->
+                        <div class="w-full flex-shrink-0 px-2">
+                            <div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden">
+                                <div class="aspect-[16/9] bg-gray-200 relative">
+                                    <img src="images/355k.png" alt="8094 Arnold St, Dearborn Heights" class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                    <div class="absolute top-4 left-4 right-4 flex justify-between items-start">
+                                        <div class="bg-magenta text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            SOLD JUL 2024
+                                        </div>
+                                        <div class="bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            SELLER
+                                        </div>
+                                    </div>
+                                    <div class="absolute bottom-4 left-4 right-4">
+                                        <h3 class="text-white font-black text-3xl mb-2">$355,000</h3>
+                                        <p class="text-white/90 text-lg mb-1">8094 Arnold St</p>
+                                        <p class="text-white/80">Dearborn Heights, MI 48127</p>
+                                    </div>
+                                </div>
+                                <div class="p-8">
+                                    <div class="flex items-center gap-1 mb-4">
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    </div>
+                                    <p class="text-xl text-gray-700 italic leading-relaxed">"Zeina's expertise in Dearborn Heights got us multiple offers. She knows the market inside and out!"</p>
+                                    <div class="flex items-center gap-3 mt-6 pt-6 border-t border-gray-100">
+                                        <div class="w-12 h-12 bg-magenta-200 rounded-full flex items-center justify-center font-bold text-magenta">JM</div>
+                                        <div>
+                                            <div class="font-bold text-gray-900">J.M.</div>
+                                            <div class="text-sm text-gray-500">Seller, Dearborn Heights</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4: Dearborn $270K -->
+                        <div class="w-full flex-shrink-0 px-2">
+                            <div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden">
+                                <div class="aspect-[16/9] bg-gray-200 relative">
+                                    <img src="images/270k.jpg" alt="1734 N Melborn St, Dearborn" class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                    <div class="absolute top-4 left-4 right-4 flex justify-between items-start">
+                                        <div class="bg-magenta text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            SOLD MAR 2023
+                                        </div>
+                                        <div class="bg-green-600 text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            BUYER
+                                        </div>
+                                    </div>
+                                    <div class="absolute bottom-4 left-4 right-4">
+                                        <h3 class="text-white font-black text-3xl mb-2">$270,000</h3>
+                                        <p class="text-white/90 text-lg mb-1">1734 N Melborn St</p>
+                                        <p class="text-white/80">Dearborn, MI • Howard Park</p>
+                                    </div>
+                                </div>
+                                <div class="p-8">
+                                    <div class="flex items-center gap-1 mb-4">
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    </div>
+                                    <p class="text-xl text-gray-700 italic leading-relaxed">"Found us the perfect home in Howard Park! Zeina understood exactly what we wanted and delivered."</p>
+                                    <div class="flex items-center gap-3 mt-6 pt-6 border-t border-gray-100">
+                                        <div class="w-12 h-12 bg-magenta-200 rounded-full flex items-center justify-center font-bold text-magenta">AS</div>
+                                        <div>
+                                            <div class="font-bold text-gray-900">A.S.</div>
+                                            <div class="text-sm text-gray-500">Buyer, Dearborn</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 5: Livonia $288K -->
+                        <div class="w-full flex-shrink-0 px-2">
+                            <div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden">
+                                <div class="aspect-[16/9] bg-gray-200 relative">
+                                    <img src="images/288k.jpg" alt="15978 Merriman Rd, Livonia" class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                    <div class="absolute top-4 left-4 right-4 flex justify-between items-start">
+                                        <div class="bg-magenta text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            SOLD APR 2024
+                                        </div>
+                                        <div class="bg-green-600 text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            BUYER
+                                        </div>
+                                    </div>
+                                    <div class="absolute bottom-4 left-4 right-4">
+                                        <h3 class="text-white font-black text-3xl mb-2">$288,000</h3>
+                                        <p class="text-white/90 text-lg mb-1">15978 Merriman Rd</p>
+                                        <p class="text-white/80">Livonia, MI 48154</p>
+                                    </div>
+                                </div>
+                                <div class="p-8">
+                                    <div class="flex items-center gap-1 mb-4">
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    </div>
+                                    <p class="text-xl text-gray-700 italic leading-relaxed">"Zeina helped us navigate a competitive market. Her negotiation skills saved us thousands!"</p>
+                                    <div class="flex items-center gap-3 mt-6 pt-6 border-t border-gray-100">
+                                        <div class="w-12 h-12 bg-magenta-200 rounded-full flex items-center justify-center font-bold text-magenta">DP</div>
+                                        <div>
+                                            <div class="font-bold text-gray-900">D.P.</div>
+                                            <div class="text-sm text-gray-500">Buyer, Livonia</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 6: Garden City $258K -->
+                        <div class="w-full flex-shrink-0 px-2">
+                            <div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden">
+                                <div class="aspect-[16/9] bg-gray-200 relative">
+                                    <img src="images/258k.png" alt="5856 Henry Ruff Rd, Garden City" class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                    <div class="absolute top-4 left-4 right-4 flex justify-between items-start">
+                                        <div class="bg-magenta text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            SOLD OCT 2024
+                                        </div>
+                                        <div class="bg-green-600 text-white px-4 py-2 rounded-full text-sm font-black shadow-lg">
+                                            BUYER
+                                        </div>
+                                    </div>
+                                    <div class="absolute bottom-4 left-4 right-4">
+                                        <h3 class="text-white font-black text-3xl mb-2">$258,000</h3>
+                                        <p class="text-white/90 text-lg mb-1">5856 Henry Ruff Rd</p>
+                                        <p class="text-white/80">Garden City, MI 48135</p>
+                                    </div>
+                                </div>
+                                <div class="p-8">
+                                    <div class="flex items-center gap-1 mb-4">
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    </div>
+                                    <p class="text-xl text-gray-700 italic leading-relaxed">"Patient, professional, and always available. Zeina made buying our first home a breeze!"</p>
+                                    <div class="flex items-center gap-3 mt-6 pt-6 border-t border-gray-100">
+                                        <div class="w-12 h-12 bg-magenta-200 rounded-full flex items-center justify-center font-bold text-magenta">LW</div>
+                                        <div>
+                                            <div class="font-bold text-gray-900">L.W.</div>
+                                            <div class="text-sm text-gray-500">Buyer, Garden City</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Navigation Arrows (Desktop) -->
+                <button onclick="prevSlide()" class="hidden md:block absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 bg-white text-magenta w-14 h-14 rounded-full shadow-2xl hover:bg-magenta hover:text-white transition z-10">
+                    <svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M15 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+                <button onclick="nextSlide()" class="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 bg-white text-magenta w-14 h-14 rounded-full shadow-2xl hover:bg-magenta hover:text-white transition z-10">
+                    <svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </button>
+
+                <!-- Navigation Dots -->
+                <div class="flex justify-center gap-3 mt-8" id="carousel-dots">
+                    <button onclick="goToSlide(0)" class="carousel-dot w-3 h-3 rounded-full bg-magenta transition"></button>
+                    <button onclick="goToSlide(1)" class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition"></button>
+                    <button onclick="goToSlide(2)" class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition"></button>
+                    <button onclick="goToSlide(3)" class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition"></button>
+                    <button onclick="goToSlide(4)" class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition"></button>
+                    <button onclick="goToSlide(5)" class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition"></button>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#valuation" class="inline-flex items-center justify-center gap-3 bg-magenta text-white px-10 py-5 rounded-2xl text-lg font-black hover:bg-magenta-600 transition shadow-xl glow">
+                    GET YOUR HOME VALUE
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE ZEINA -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl font-black mb-4">Why <span class="text-magenta">Choose Zeina?</span></h2>
+                <p class="text-xl text-gray-600">Results that speak louder than words</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <!-- Benefit 1 -->
+                <div class="text-center group hover-scale">
+                    <div class="w-20 h-20 bg-gradient-to-br from-magenta to-pink-500 rounded-3xl flex items-center justify-center mx-auto mb-6 shadow-xl group-hover:shadow-2xl transition">
+                        <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M8.433 7.418c.155-.103.346-.196.567-.267v1.698a2.305 2.305 0 01-.567-.267C8.07 8.34 8 8.114 8 8c0-.114.07-.34.433-.582zM11 12.849v-1.698c.22.071.412.164.567.267.364.243.433.468.433.582 0 .114-.07.34-.433.582a2.305 2.305 0 01-.567.267z"/>
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v.092a4.535 4.535 0 00-1.676.662C6.602 6.234 6 7.009 6 8c0 .99.602 1.765 1.324 2.246.48.32 1.054.545 1.676.662v1.941c-.391-.127-.68-.317-.843-.504a1 1 0 10-1.51 1.31c.562.649 1.413 1.076 2.353 1.253V15a1 1 0 102 0v-.092a4.535 4.535 0 001.676-.662C13.398 13.766 14 12.991 14 12c0-.99-.602-1.765-1.324-2.246A4.535 4.535 0 0011 9.092V7.151c.391.127.68.317.843.504a1 1 0 101.511-1.31c-.563-.649-1.413-1.076-2.354-1.253V5z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-black mb-3">Top Dollar Strategy</h3>
+                    <p class="text-gray-600">Expert pricing using AI + market data. <span class="font-bold text-gray-900">Average 4-7% over asking.</span></p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="text-center group hover-scale">
+                    <div class="w-20 h-20 bg-gradient-to-br from-magenta to-pink-500 rounded-3xl flex items-center justify-center mx-auto mb-6 shadow-xl group-hover:shadow-2xl transition">
+                        <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 0l-2 2a1 1 0 101.414 1.414L8 10.414l1.293 1.293a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-black mb-3">Fast Marketing</h3>
+                    <p class="text-gray-600">Pro photos, staging, social ads. <span class="font-bold text-gray-900">Listed in 7 days, sold in 20.</span></p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="text-center group hover-scale">
+                    <div class="w-20 h-20 bg-gradient-to-br from-magenta to-pink-500 rounded-3xl flex items-center justify-center mx-auto mb-6 shadow-xl group-hover:shadow-2xl transition">
+                        <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-black mb-3">Zero Stress</h3>
+                    <p class="text-gray-600">We handle everything: inspections, repairs, closing. <span class="font-bold text-gray-900">You just show up to sign.</span></p>
+                </div>
+            </div>
+
+            <!-- Extra differentiators -->
+            <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <div class="flex items-start gap-4 bg-gray-50 p-6 rounded-2xl">
+                    <div class="flex-shrink-0">
+                        <div class="w-12 h-12 bg-magenta rounded-xl flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 5a2 2 0 012-2h7a2 2 0 012 2v4a2 2 0 01-2 2H9l-3 3v-3H4a2 2 0 01-2-2V5z"/>
+                                <path d="M15 7v2a4 4 0 01-4 4H9.828l-1.766 1.767c.28.149.599.233.938.233h2l3 3v-3h2a2 2 0 002-2V9a2 2 0 00-2-2h-1z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Multilingual Service</h4>
+                        <p class="text-gray-600 text-sm">Fluent in <span class="font-semibold">English, Arabic, and French</span>. Serve diverse communities with ease.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 bg-gray-50 p-6 rounded-2xl">
+                    <div class="flex-shrink-0">
+                        <div class="w-12 h-12 bg-magenta rounded-xl flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Local Expert</h4>
+                        <p class="text-gray-600 text-sm"><span class="font-semibold">5 years</span> selling in Wayne, Washtenaw, Oakland. I know every neighborhood inside-out.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE STRATEGY - Visual Process -->
+    <section class="py-20 bg-gradient-to-br from-gray-900 to-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-magenta/20 border border-magenta text-magenta px-4 py-2 rounded-full text-sm font-bold mb-4">
+                    THE WINNING STRATEGY
+                </div>
+                <h2 class="text-4xl md:text-6xl font-black mb-4">How We Get You<br><span class="text-magenta">Top Dollar</span></h2>
+                <p class="text-xl text-gray-400">Three steps. Maximum results.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 md:gap-12">
+                <!-- Step 1 -->
+                <div class="relative">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-magenta rounded-2xl flex items-center justify-center text-3xl font-black shadow-2xl">
+                                1
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-black mb-3">Price It Perfect</h3>
+                            <ul class="space-y-2 text-gray-300">
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-magenta flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span>AI-powered market analysis</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-magenta flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span>Recent comps in your area</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-magenta flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span>Strategic pricing to attract bidders</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Connector line -->
+                    <div class="hidden md:block absolute top-8 -right-6 w-12 h-0.5 bg-magenta/30"></div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-magenta rounded-2xl flex items-center justify-center text-3xl font-black shadow-2xl">
+                                2
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-black mb-3">Market It Hard</h3>
+                            <ul class="space-y-2 text-gray-300">
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-magenta flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span>Professional photography</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-magenta flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span>Social media ads targeting buyers</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-magenta flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span>MLS + major listing sites</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Connector line -->
+                    <div class="hidden md:block absolute top-8 -right-6 w-12 h-0.5 bg-magenta/30"></div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-magenta rounded-2xl flex items-center justify-center text-3xl font-black shadow-2xl">
+                                3
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-black mb-3">Negotiate & Close</h3>
+                            <ul class="space-y-2 text-gray-300">
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-magenta flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span>Handle multiple offers</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-magenta flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span>Coordinate inspections & repairs</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-magenta flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span>Smooth closing, on time</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Result callout -->
+            <div class="mt-16 bg-gradient-to-r from-magenta to-pink-500 rounded-3xl p-8 md:p-12 text-center">
+                <div class="text-5xl md:text-6xl font-black mb-4">Result?</div>
+                <div class="text-2xl md:text-3xl mb-6">Your home sells <span class="underline">fast</span>, for <span class="underline">top dollar</span>, with <span class="underline">zero stress</span>.</div>
+                <a href="#valuation" class="inline-flex items-center justify-center gap-3 bg-white text-magenta px-10 py-5 rounded-2xl text-lg font-black hover:bg-gray-50 transition shadow-2xl">
+                    GET STARTED NOW
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUYERS SECTION -->
+    <section class="py-20 bg-gradient-to-br from-magenta-600 to-pink-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left: Content -->
+                <div>
+                    <div class="inline-block bg-white/20 px-4 py-2 rounded-full text-sm font-bold mb-6">
+                        🏡 FOR HOME BUYERS
+                    </div>
+                    <h2 class="text-4xl md:text-6xl font-black mb-6">Ready to Find<br>Your Dream Home?</h2>
+                    <p class="text-xl md:text-2xl mb-8 text-white/90 leading-relaxed">
+                        I'll help you find the perfect property, negotiate the best deal, and make your first (or next) home purchase stress-free.
+                    </p>
+
+                    <!-- Buyer Benefits -->
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-magenta" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-black text-lg mb-1">Access to Off-Market Listings</h3>
+                                <p class="text-white/80">See homes before they hit Zillow</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-magenta" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-black text-lg mb-1">Expert Negotiation</h3>
+                                <p class="text-white/80">Win bidding wars without overpaying</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-magenta" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-black text-lg mb-1">Inspection Guidance</h3>
+                                <p class="text-white/80">Know exactly what you're buying</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-magenta" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-black text-lg mb-1">First-Time Buyer Programs</h3>
+                                <p class="text-white/80">Access down payment assistance & special loans</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#buyer-alerts" class="inline-flex items-center justify-center gap-3 bg-white text-magenta px-10 py-5 rounded-2xl text-lg font-black hover:bg-gray-50 transition shadow-2xl">
+                        GET LISTING ALERTS
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Right: Stats or Image -->
+                <div class="relative">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-8 md:p-12">
+                        <h3 class="text-3xl font-black mb-8 text-center">Why Buyers Love Working With Me</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-sm">
+                                <div class="text-5xl font-black mb-2">$1.1M</div>
+                                <div class="text-lg font-bold text-white/90">Total value bought</div>
+                            </div>
+                            
+                            <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-sm">
+                                <div class="text-5xl font-black mb-2">92%</div>
+                                <div class="text-lg font-bold text-white/90">Won on first offer</div>
+                            </div>
+                            
+                            <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-sm">
+                                <div class="text-5xl font-black mb-2">$18K</div>
+                                <div class="text-lg font-bold text-white/90">Avg saved through negotiation</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UNIFIED CONTACT FORM -->
+    <section id="valuation" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="inline-block bg-magenta text-white px-4 py-2 rounded-full text-sm font-bold mb-4">
+                    ⚡ 24-HOUR RESPONSE
+                </div>
+                <h2 class="text-4xl md:text-6xl font-black mb-4">Let's Get<br><span class="text-magenta">Started</span></h2>
+                <p class="text-xl text-gray-400">Tell us what you need. We'll take it from there.</p>
+            </div>
+
+            <form action="https://formsubmit.co/zeejaber2025@gmail.com" method="POST" id="unified-form" class="bg-white rounded-3xl p-8 md:p-12 shadow-2xl">
+                
+                <!-- FormSubmit Configuration -->
+                <input type="hidden" name="_subject" value="🏠 New Lead from ZeinaJaber.com">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="https://zeinajaber.com/?success=true">
+                <input type="text" name="_honey" style="display:none">
+                
+                <!-- Step 1: What are you interested in? -->
+                <div class="mb-8">
+                    <label class="block text-lg font-black text-gray-900 mb-4 text-center">I'm interested in:</label>
+                    <div class="grid grid-cols-3 gap-4">
+                        <button type="button" onclick="selectInterest('selling')" 
+                                class="interest-btn px-6 py-4 border-3 border-gray-300 rounded-xl font-bold text-gray-700 hover:border-magenta hover:bg-magenta-50 transition"
+                                data-interest="selling">
+                            🏠 Selling
+                        </button>
+                        <button type="button" onclick="selectInterest('buying')" 
+                                class="interest-btn px-6 py-4 border-3 border-gray-300 rounded-xl font-bold text-gray-700 hover:border-magenta hover:bg-magenta-50 transition"
+                                data-interest="buying">
+                            🔑 Buying
+                        </button>
+                        <button type="button" onclick="selectInterest('both')" 
+                                class="interest-btn px-6 py-4 border-3 border-gray-300 rounded-xl font-bold text-gray-700 hover:border-magenta hover:bg-magenta-50 transition"
+                                data-interest="both">
+                            🏡 Both
+                        </button>
+                    </div>
+                    <input type="hidden" name="interest" id="interest-value" required>
+                </div>
+
+                <!-- Basic Info (always shown) -->
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">Your Name *</label>
+                        <input type="text" name="name" required class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">Phone Number *</label>
+                        <input type="tel" name="phone" required class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg" placeholder="734-404-4654">
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-bold text-gray-700 mb-2">Email *</label>
+                    <input type="email" name="email" required class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg" placeholder="your@email.com">
+                </div>
+
+                <!-- Selling Fields (shown when selling or both) -->
+                <div id="selling-fields" class="hidden mb-6">
+                    <div class="bg-magenta-50 rounded-2xl p-6 mb-6">
+                        <h3 class="font-bold text-lg text-gray-900 mb-4">For Selling:</h3>
+                        <div class="mb-4">
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Property Address</label>
+                            <input type="text" name="property_address" class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg" placeholder="123 Main St, Dearborn, MI">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">Timeline</label>
+                                <select name="timeline" class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg">
+                                    <option>ASAP</option>
+                                    <option>30 days</option>
+                                    <option>60 days</option>
+                                    <option>90+ days</option>
+                                    <option>Just exploring</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">Bedrooms</label>
+                                <select name="bedrooms" class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg">
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3</option>
+                                    <option>4</option>
+                                    <option>5+</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Buying Fields (shown when buying or both) -->
+                <div id="buying-fields" class="hidden mb-6">
+                    <div class="bg-gray-50 rounded-2xl p-6">
+                        <h3 class="font-bold text-lg text-gray-900 mb-4">For Buying:</h3>
+                        <div class="mb-4">
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Preferred Areas</label>
+                            <input type="text" name="preferred_areas" class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg" placeholder="e.g., Dearborn, Canton, Ann Arbor">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">Max Budget</label>
+                                <input type="text" name="max_budget" class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg" placeholder="$400,000">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">Min Beds</label>
+                                <select name="min_beds" class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg">
+                                    <option>Any</option>
+                                    <option>1+</option>
+                                    <option>2+</option>
+                                    <option>3+</option>
+                                    <option>4+</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Optional Message -->
+                <div class="mb-8">
+                    <label class="block text-sm font-bold text-gray-700 mb-2">Anything else we should know? (Optional)</label>
+                    <textarea name="message" rows="3" class="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-magenta focus:ring-0 text-gray-900 text-lg" placeholder="Tell us more about your situation..."></textarea>
+                </div>
+
+                <button type="submit" id="submit-btn" class="w-full bg-gray-300 text-gray-500 px-10 py-6 rounded-2xl text-xl font-black cursor-not-allowed" disabled>
+                    SELECT AN OPTION ABOVE
+                </button>
+
+                <p class="text-center text-sm text-gray-500 mt-6">
+                    🔒 Your information is secure. We'll respond within 24 hours.
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- AREAS - Compact -->
+    <section class="py-16 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl font-black text-gray-900 mb-2">Serving Southeast Michigan</h3>
+                <p class="text-gray-600">Wayne • Washtenaw • Oakland Counties</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3">
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">Dearborn</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">Canton</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">Livonia</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">Ann Arbor</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">Novi</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">Troy</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">Dearborn Heights</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">Westland</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">Ypsilanti</span>
+                <span class="px-4 py-2 bg-gray-100 rounded-full text-sm font-semibold">+ More</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER - Minimal -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="text-2xl font-black mb-4">ZEINA JABER</div>
+                    <p class="text-gray-400">Licensed Real Estate Agent</p>
+                    <p class="text-sm text-gray-500 mt-2">Sunflower Realty LLC<br>License #443687</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <p class="text-gray-400 mb-2">
+                        <a href="tel:7344044654" class="hover:text-magenta transition">734-404-4654</a>
+                    </p>
+                    <p class="text-gray-400 mb-2">
+                        <a href="mailto:zeejaber2025@gmail.com" class="hover:text-magenta transition">zeejaber2025@gmail.com</a>
+                    </p>
+                    <p class="text-gray-400 text-sm">835 Mason St. Ste D175<br>Dearborn, MI 48124</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Languages</h4>
+                    <p class="text-gray-400">English, Arabic, French</p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-white/10 px-3 py-1 rounded-full text-xs">Equal Housing Opportunity</span>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+                <p>© 2025 Zeina Jaber Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA (Desktop) -->
+    <div class="sticky-cta">
+        <a href="#valuation" class="flex items-center gap-3 bg-magenta text-white px-8 py-4 rounded-full font-bold shadow-2xl glow hover:bg-magenta-600 transition">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/>
+            </svg>
+            <span>Free Valuation</span>
+        </a>
+    </div>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bar fixed bottom-0 left-0 right-0 bg-white border-t-2 border-gray-200 px-4 py-3 shadow-2xl z-50">
+        <div class="grid grid-cols-3 gap-2">
+            <a href="#valuation" class="bg-magenta text-white px-4 py-3 rounded-xl font-bold text-center text-xs">
+                Selling
+            </a>
+            <a href="#buyer-alerts" class="bg-gray-900 text-white px-4 py-3 rounded-xl font-bold text-center text-xs">
+                Buying
+            </a>
+            <a href="tel:7344044654" class="flex items-center justify-center bg-green-500 text-white rounded-xl">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Carousel functionality
+        let currentSlide = 0;
+        const totalSlides = 6;
+        let carouselInterval;
+
+        function updateCarousel() {
+            const track = document.getElementById('carousel-track');
+            const dots = document.querySelectorAll('.carousel-dot');
+            
+            track.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            dots.forEach((dot, index) => {
+                if (index === currentSlide) {
+                    dot.classList.remove('bg-gray-300');
+                    dot.classList.add('bg-magenta');
+                } else {
+                    dot.classList.remove('bg-magenta');
+                    dot.classList.add('bg-gray-300');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateCarousel();
+            resetAutoPlay();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateCarousel();
+            resetAutoPlay();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateCarousel();
+            resetAutoPlay();
+        }
+
+        function resetAutoPlay() {
+            clearInterval(carouselInterval);
+            carouselInterval = setInterval(nextSlide, 5000);
+        }
+
+        // Auto-play carousel every 5 seconds
+        carouselInterval = setInterval(nextSlide, 5000);
+
+        // Touch support for mobile swipe
+        let touchStartX = 0;
+        let touchEndX = 0;
+        
+        const carousel = document.getElementById('carousel');
+        
+        carousel.addEventListener('touchstart', e => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+        
+        carousel.addEventListener('touchend', e => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+        
+        function handleSwipe() {
+            if (touchEndX < touchStartX - 50) nextSlide();
+            if (touchEndX > touchStartX + 50) prevSlide();
+        }
+
+        // Number count-up animation
+        function animateCount(el) {
+            const target = parseInt(el.getAttribute('data-count'));
+            const suffix = el.getAttribute('data-suffix') || '';
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    el.textContent = target + suffix;
+                    clearInterval(timer);
+                } else {
+                    el.textContent = Math.floor(current) + suffix;
+                }
+            }, 16);
+        }
+
+        // Trigger count animation when in view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('animated')) {
+                    entry.target.classList.add('animated');
+                    animateCount(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.count-up').forEach(el => {
+            if (el.hasAttribute('data-count')) {
+                observer.observe(el);
+            }
+        });
+
+        // Show floating CTA on scroll
+        window.addEventListener('scroll', () => {
+            const stickyCta = document.querySelector('.sticky-cta');
+            if (window.scrollY > 800) {
+                stickyCta.classList.add('show');
+            } else {
+                stickyCta.classList.remove('show');
+            }
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Smart form interest selector
+        function selectInterest(type) {
+            // Update hidden field
+            document.getElementById('interest-value').value = type;
+            
+            // Update button states
+            document.querySelectorAll('.interest-btn').forEach(btn => {
+                btn.classList.remove('border-magenta', 'bg-magenta', 'text-white');
+                btn.classList.add('border-gray-300', 'text-gray-700');
+            });
+            
+            // Highlight selected
+            const selectedBtn = document.querySelector(`[data-interest="${type}"]`);
+            selectedBtn.classList.remove('border-gray-300', 'text-gray-700');
+            selectedBtn.classList.add('border-magenta', 'bg-magenta', 'text-white');
+            
+            // Show/hide relevant fields
+            const sellingFields = document.getElementById('selling-fields');
+            const buyingFields = document.getElementById('buying-fields');
+            const submitBtn = document.getElementById('submit-btn');
+            
+            sellingFields.classList.add('hidden');
+            buyingFields.classList.add('hidden');
+            
+            if (type === 'selling') {
+                sellingFields.classList.remove('hidden');
+                submitBtn.textContent = 'GET MY FREE VALUATION →';
+                submitBtn.className = 'w-full bg-magenta text-white px-10 py-6 rounded-2xl text-xl font-black hover:bg-magenta-600 transition shadow-2xl glow';
+                submitBtn.disabled = false;
+            } else if (type === 'buying') {
+                buyingFields.classList.remove('hidden');
+                submitBtn.textContent = 'START RECEIVING ALERTS →';
+                submitBtn.className = 'w-full bg-magenta text-white px-10 py-6 rounded-2xl text-xl font-black hover:bg-magenta-600 transition shadow-2xl glow';
+                submitBtn.disabled = false;
+            } else if (type === 'both') {
+                sellingFields.classList.remove('hidden');
+                buyingFields.classList.remove('hidden');
+                submitBtn.textContent = 'LET\'S TALK - I NEED BOTH →';
+                submitBtn.className = 'w-full bg-magenta text-white px-10 py-6 rounded-2xl text-xl font-black hover:bg-magenta-600 transition shadow-2xl glow';
+                submitBtn.disabled = false;
+            }
+        }
+
+        // Unified form submission
+        function handleUnifiedSubmit(event) {
+            // Validate that interest is selected
+            const interest = document.getElementById('interest-value').value;
+            if (!interest) {
+                event.preventDefault();
+                alert('Please select whether you\'re interested in Selling, Buying, or Both');
+                return false;
+            }
+            
+            // Show loading state
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.textContent = 'SENDING...';
+            submitBtn.disabled = true;
+            
+            // Form will submit to FormSubmit naturally
+            return true;
+        }
+
+        // Check for success parameter and show message
+        window.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('success') === 'true') {
+                // Show success message
+                const successMessage = document.createElement('div');
+                successMessage.innerHTML = `
+                    <div style="position: fixed; top: 20px; right: 20px; background: linear-gradient(135deg, #E91E8C 0%, #FF6B9D 100%); color: white; padding: 20px 30px; border-radius: 16px; box-shadow: 0 10px 40px rgba(233, 30, 140, 0.3); z-index: 9999; animation: slideIn 0.3s ease-out;">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <svg style="width: 24px; height: 24px;" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <div>
+                                <div style="font-weight: 800; font-size: 18px;">Message Sent!</div>
+                                <div style="font-size: 14px; opacity: 0.9; margin-top: 4px;">Zeina will contact you within 24 hours.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <style>
+                        @keyframes slideIn {
+                            from { transform: translateX(400px); opacity: 0; }
+                            to { transform: translateX(0); opacity: 1; }
+                        }
+                    </style>
+                `;
+                document.body.appendChild(successMessage);
+                
+                // Remove success message after 5 seconds
+                setTimeout(() => {
+                    successMessage.style.opacity = '0';
+                    successMessage.style.transition = 'opacity 0.3s ease-out';
+                    setTimeout(() => successMessage.remove(), 300);
+                }, 5000);
+                
+                // Clean URL
+                window.history.replaceState({}, document.title, window.location.pathname);
+            }
+        });
+    </script>
+</body>
+</html>
